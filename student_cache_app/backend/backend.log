@@ -1,0 +1,29 @@
+nohup: ignoring input
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2025-11-02T06:38:37.665-05:00  INFO 4804 --- [student-cache-backend] [           main] com.example.demo.DemoApplication         : Starting DemoApplication v0.0.1-SNAPSHOT using Java 17.0.16 with PID 4804 (/home/ubuntu/StudentCacheApp/backend/target/demo-0.0.1-SNAPSHOT.jar started by ubuntu in /home/ubuntu/StudentCacheApp/backend)
+2025-11-02T06:38:37.672-05:00  INFO 4804 --- [student-cache-backend] [           main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-11-02T06:38:38.671-05:00  INFO 4804 --- [student-cache-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-11-02T06:38:38.681-05:00  INFO 4804 --- [student-cache-backend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-02T06:38:38.681-05:00  INFO 4804 --- [student-cache-backend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-02T06:38:38.719-05:00  INFO 4804 --- [student-cache-backend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-02T06:38:38.721-05:00  INFO 4804 --- [student-cache-backend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 955 ms
+2025-11-02T06:38:38.858-05:00  WARN 4804 --- [student-cache-backend] [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 0680a3a7-b5c7-40c2-88d5-efe9bb07b43d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-02T06:38:38.971-05:00  INFO 4804 --- [student-cache-backend] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@46a145ba, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7ab34619, org.springframework.security.web.context.SecurityContextHolderFilter@32130e61, org.springframework.security.web.header.HeaderWriterFilter@2f5b8250, org.springframework.web.filter.CorsFilter@43f0c2d1, org.springframework.security.web.authentication.logout.LogoutFilter@2bc378f7, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4996c99, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1b956cfa, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@ae2db25, org.springframework.security.web.access.ExceptionTranslationFilter@6e4f263e, org.springframework.security.web.access.intercept.AuthorizationFilter@3d0035d2]
+2025-11-02T06:38:39.246-05:00  INFO 4804 --- [student-cache-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2025-11-02T06:38:39.259-05:00  INFO 4804 --- [student-cache-backend] [           main] com.example.demo.DemoApplication         : Started DemoApplication in 2.033 seconds (process running for 2.471)
+2025-11-02T06:38:40.313-05:00  INFO 4804 --- [student-cache-backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-02T06:38:40.313-05:00  INFO 4804 --- [student-cache-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-02T06:38:40.314-05:00  INFO 4804 --- [student-cache-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms

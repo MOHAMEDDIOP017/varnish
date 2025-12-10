@@ -1,0 +1,48 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+
+  <div class="cache-status-section">
+    <h2>Statut du Cache Varnish</h2>
+    <p><strong>Statut :</strong> <span [ngClass]="cacheStatus.includes('HIT') ? 'cache-hit' : 'cache-miss'">{{ cacheStatus }}</span></p>
+    <p><strong>Temps de Réponse :</strong> {{ requestTime }} ms</p>
+    <div class="cache-info">
+
+    </div>
+    <div class="search-bar">
+      <input type="text" [(ngModel)]="searchQuery" placeholder="Rechercher par Nom ou Prénom..." (keyup.enter)="loadStudents(true)">
+      <button (click)="loadStudents(true)">Rechercher</button>
+    </div>
+    <div class="action-buttons">
+      <button (click)="loadStudents()">Recharger la Page ({{ page }})</button>
+    </div>
+  </div>
+
+  <div class="pagination-section">
+    <button (click)="prevPage()" [disabled]="page === 0">Page Précédente</button>
+    <span class="page-info">Page Actuelle: {{ page }}</span>
+    <button (click)="nextPage()">Page Suivante</button>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nom</th>
+          <th>Prénom</th>
+          <th>Email</th>
+          <th>Mot de Passe</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let etudiant of etudiants">
+          <td>{{ etudiant.id }}</td>
+          <td>{{ etudiant.nom }}</td>
+          <td>{{ etudiant.prenom }}</td>
+          <td>{{ etudiant.email }}</td>
+          <td class="password-field">{{ etudiant.motDePasseHache }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
